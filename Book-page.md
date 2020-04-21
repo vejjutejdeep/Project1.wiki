@@ -1,4 +1,4 @@
-To create a web page which shows the detailed description of a book. When an user searches for a book and clicked on the specific book, the new web page i.e book page should be opened.
+Book page is a web page which shows the detailed description of a book. When an user searches for a book and clicked on the specific book, the new web page i.e book page should be opened.
 
 It will contain the following details of a book:
 
