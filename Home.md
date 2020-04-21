@@ -1,1 +1,2 @@
-Welcome to the Project1 wiki!
+We are implementing the following features.
+1. [search features](https://github.com/vejjutejdeep/Project1/wiki/search)
