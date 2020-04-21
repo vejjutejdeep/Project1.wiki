@@ -13,6 +13,7 @@ How to do
 2. if the user hasn't reviewed the book will have a review button expands the comment box with a rating scale from 1 to 10 beside it and a submit button in the comment box will be displayed.
 3. The list of reviews will be displayed on the book page with the first review belongs to the user who has logged in.
 4. The list will be displayed based on the latest submitted.
+5. Reviews will be displayed in the count of 10 per page and will have an option at the bottom "More reviews" by limiting the content.
 
 ## SERVER SIDE:
 1. Once the review is submitted, then the review is added to the data model.
