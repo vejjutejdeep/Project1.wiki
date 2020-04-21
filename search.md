@@ -2,7 +2,7 @@ Welcome to the Project1 wiki!
 Search 
 # Back end
 We need two functions to complete the mentioned below.
-The first function is userhome from which contains the search bar logout button and the results of the 
+The first function is userhome from which contains the search bar logout button and the results of the search intended.
 In the search, we have two main tasks to perform. They are
 * On the home page, we have to display the books we have available in the database.
 * The second task is to insert a search bar that can search the book based on the different attributes of the book
@@ -20,3 +20,11 @@ We have to use the select query to figure out the result and we also have to kno
 Through these ideas, the two tasks of creating the home page and searching for the results can be done.
 
 # Front end
+In the front end, we can use the single HTML page that can be used as the userhome and on the same page we can display the result of the searches made.
+we can maintain a uniform styling format using one CSS file to improve the appealing nature to the end-user.
+
+# Data model:
+The data model used is the **books table** which contains the details of the books that can be used in the queries in the back-end.
+
+# Testing
+when someone obtains our code to test my features they have to try to give different input in the search bar and verify the results and check if the feature works properly.
