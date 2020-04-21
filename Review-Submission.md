@@ -14,6 +14,6 @@ How to do
 3. The list of reviews will be displayed on the book page with the first review belongs to the user who has logged in.
 4. The list will be displayed based on the latest submitted.
 
-## BACK END:
+## SERVER SIDE:
 1. Once the review is submitted, then the review is added to the data model.
 2. it will reload the page and will display the review added in the list of reviews and the review button option will get removed.
